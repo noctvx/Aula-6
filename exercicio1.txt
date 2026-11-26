@@ -1,0 +1,13 @@
+Exercício 1 – Estrutura de um Nó (Teórico)
+1. Qual a função do campo dado?
+
+Armazena o valor ou informação que será guardada naquele nó da lista.
+
+2. Qual a função do ponteiro proximo?
+
+Armazena o endereço do próximo nó da lista, permitindo conectar os elementos.
+
+3. Por que o ponteiro possui o tipo struct No *?
+
+Porque ele precisa armazenar o endereço de outro elemento da mesma estrutura No,
+ permitindo criar uma sequência de nós conectados.
